@@ -1,0 +1,1517 @@
+[2025-09-01 03:07:43,325: INFO: main: This is a log message from main.py]
+[2025-09-01 03:07:53,997: INFO: main: This is a log message from main.py]
+[2025-09-01 03:07:55,430: INFO: main: This is a log message from main.py]
+[2025-09-01 03:10:48,904: INFO: main: This is a log message from main.py]
+[2025-09-06 15:25:10,112: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-06 15:25:10,113: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-06 15:47:21,277: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-06 15:47:21,283: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-06 16:20:35,792: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:20:41,694: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:21:56,974: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:23:25,477: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:24:24,142: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:24:29,505: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:24:31,745: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:24:41,064: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:24:43,623: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:24:54,025: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:25:00,563: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:25:08,070: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:25:36,275: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-06 16:25:36,277: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-06 16:29:07,688: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:29:30,004: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:29:49,031: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:30:04,055: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:30:09,013: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:30:10,401: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:30:19,167: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:30:32,099: ERROR: common: Error reading the yaml file: config/config.yaml. Error: [Errno 2] No such file or directory: 'config/config.yaml']
+[2025-09-06 16:30:43,810: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-06 16:30:43,811: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-06 16:30:55,442: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-06 16:30:55,444: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-06 16:31:04,812: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-06 16:31:04,814: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-06 16:32:19,846: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-06 16:32:19,847: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-06 16:32:19,848: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-06 16:32:43,763: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-06 16:32:43,766: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-06 16:32:43,767: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-06 16:32:43,771: INFO: common: Directory created at: artifacts]
+[2025-09-06 16:32:43,771: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-06 16:34:18,143: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-06 16:34:18,145: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-06 16:34:18,146: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-06 16:34:18,146: INFO: common: Directory created at: artifacts]
+[2025-09-06 16:34:18,147: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-06 16:35:36,565: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-06 16:35:36,567: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-06 16:35:36,568: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-06 16:35:36,568: INFO: common: Directory created at: artifacts]
+[2025-09-06 16:35:36,569: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-06 16:40:46,974: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-06 16:40:46,975: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-06 16:40:46,977: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-06 16:40:46,978: INFO: common: Directory created at: artifacts]
+[2025-09-06 16:40:46,979: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-06 16:40:47,585: INFO: 501049818: File artifacts/data_ingestion/data.zip, download! with following info: 
+Connection: close
+Content-Length: 23329
+Cache-Control: max-age=300
+Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+Content-Type: application/zip
+ETag: "c69888a4ae59bc5a893392785a938ccd4937981c06ba8a9d6a21aa52b4ab5b6e"
+Strict-Transport-Security: max-age=31536000
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-XSS-Protection: 1; mode=block
+X-GitHub-Request-Id: C0FC:1CEEE1:794574:92E918:68BC47EF
+Accept-Ranges: bytes
+Date: Sat, 06 Sep 2025 14:40:47 GMT
+Via: 1.1 varnish
+X-Served-By: cache-mad22029-MAD
+X-Cache: MISS
+X-Cache-Hits: 0
+X-Timer: S1757169647.442718,VS0,VE156
+Vary: Authorization,Accept-Encoding
+Access-Control-Allow-Origin: *
+Cross-Origin-Resource-Policy: cross-origin
+X-Fastly-Request-ID: aa42b088f471d0553b408f34548cfb8923a9c88c
+Expires: Sat, 06 Sep 2025 14:45:47 GMT
+Source-Age: 0
+
+]
+[2025-09-06 16:40:47,589: INFO: 501049818: Files extracted to: artifacts/data_ingestion]
+[2025-09-06 23:08:22,300: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-06 23:08:22,301: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-06 23:08:22,302: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-06 23:08:22,302: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-06 23:08:22,302: INFO: common: Directory created at: artifacts]
+[2025-09-06 23:08:22,302: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-06 23:08:22,302: INFO: data_ingestion: File already exist]
+[2025-09-06 23:08:22,306: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-06 23:08:22,306: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-06 23:08:39,220: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-06 23:08:39,221: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-06 23:08:39,222: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-06 23:08:39,222: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-06 23:08:39,222: INFO: common: Directory created at: artifacts]
+[2025-09-06 23:08:39,222: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-06 23:08:39,400: ERROR: main: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>]
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1319, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1338, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1384, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1333, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1093, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1037, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1479, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+                ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+                                          server_hostname=server_hostname)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/main.py", line 9, in <module>
+    obj.data_ingestion()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/src/datascience/pipeline/data_ingestion_pipeline.py", line 17, in data_ingestion
+    data_ingestion.download_data()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/src/datascience/components/data_ingestion.py", line 15, in download_data
+    filename, headers = request.urlretrieve(
+                        ~~~~~~~~~~~~~~~~~~~^
+        url = self.config.source_URL,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        filename = self.config.local_data_file
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 214, in urlretrieve
+    with contextlib.closing(urlopen(url, data)) as fp:
+                            ~~~~~~~^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1367, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1322, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>
+[2025-09-06 23:08:48,935: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-06 23:08:48,936: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-06 23:08:48,936: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-06 23:08:48,937: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-06 23:08:48,937: INFO: common: Directory created at: artifacts]
+[2025-09-06 23:08:48,937: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-06 23:08:49,017: ERROR: main: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>]
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1319, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1338, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1384, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1333, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1093, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1037, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1479, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+                ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+                                          server_hostname=server_hostname)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/main.py", line 9, in <module>
+    obj.data_ingestion()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/src/datascience/pipeline/data_ingestion_pipeline.py", line 17, in data_ingestion
+    data_ingestion.download_data()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/src/datascience/components/data_ingestion.py", line 15, in download_data
+    filename, headers = request.urlretrieve(
+                        ~~~~~~~~~~~~~~~~~~~^
+        url = self.config.source_URL,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        filename = self.config.local_data_file
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 214, in urlretrieve
+    with contextlib.closing(urlopen(url, data)) as fp:
+                            ~~~~~~~^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1367, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1322, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>
+[2025-09-06 23:14:06,766: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-06 23:14:06,770: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-06 23:14:06,771: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-06 23:14:06,772: INFO: common: Directory created at: artifacts]
+[2025-09-06 23:14:06,772: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-06 23:14:07,418: INFO: 501049818: File artifacts/data_ingestion/data.zip, download! with following info: 
+Connection: close
+Content-Length: 23329
+Cache-Control: max-age=300
+Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+Content-Type: application/zip
+ETag: "c69888a4ae59bc5a893392785a938ccd4937981c06ba8a9d6a21aa52b4ab5b6e"
+Strict-Transport-Security: max-age=31536000
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-XSS-Protection: 1; mode=block
+X-GitHub-Request-Id: 4BBF:2416F6:2F02AA:375B3C:68BCA41F
+Accept-Ranges: bytes
+Date: Sat, 06 Sep 2025 21:14:07 GMT
+Via: 1.1 varnish
+X-Served-By: cache-mad22033-MAD
+X-Cache: MISS
+X-Cache-Hits: 0
+X-Timer: S1757193247.290869,VS0,VE195
+Vary: Authorization,Accept-Encoding
+Access-Control-Allow-Origin: *
+Cross-Origin-Resource-Policy: cross-origin
+X-Fastly-Request-ID: 5917b91ad7be97c59fde2af3ff5e42c4a2c0b374
+Expires: Sat, 06 Sep 2025 21:19:07 GMT
+Source-Age: 0
+
+]
+[2025-09-06 23:14:07,423: INFO: 501049818: Files extracted to: artifacts/data_ingestion]
+[2025-09-06 23:18:11,002: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-06 23:18:11,003: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-06 23:18:11,005: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-06 23:18:11,005: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-06 23:18:11,005: INFO: common: Directory created at: artifacts]
+[2025-09-06 23:18:11,005: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-06 23:18:11,143: ERROR: main: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>]
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1319, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1338, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1384, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1333, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1093, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1037, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1479, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+                ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+                                          server_hostname=server_hostname)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/main.py", line 9, in <module>
+    obj.data_ingestion()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/src/datascience/pipeline/data_ingestion_pipeline.py", line 17, in data_ingestion
+    data_ingestion.download_data()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/src/datascience/components/data_ingestion.py", line 15, in download_data
+    filename, headers = request.urlretrieve(
+                        ~~~~~~~~~~~~~~~~~~~^
+        url = self.config.source_URL,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        filename = self.config.local_data_file
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 214, in urlretrieve
+    with contextlib.closing(urlopen(url, data)) as fp:
+                            ~~~~~~~^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1367, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1322, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>
+[2025-09-07 06:52:16,635: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 06:52:16,636: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 06:52:16,637: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 06:52:16,637: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 06:52:16,637: INFO: common: Directory created at: artifacts]
+[2025-09-07 06:52:16,637: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-07 06:52:16,766: ERROR: main: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>]
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1319, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1338, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1384, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1333, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1093, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1037, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1479, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+                ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+                                          server_hostname=server_hostname)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/main.py", line 9, in <module>
+    obj.data_ingestion()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/src/datascience/pipeline/data_ingestion_pipeline.py", line 17, in data_ingestion
+    data_ingestion.download_data()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/src/datascience/components/data_ingestion.py", line 15, in download_data
+    filename, headers = request.urlretrieve(
+                        ~~~~~~~~~~~~~~~~~~~^
+        url = self.config.source_URL,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        filename = self.config.local_data_file
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 214, in urlretrieve
+    with contextlib.closing(urlopen(url, data)) as fp:
+                            ~~~~~~~^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1367, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1322, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>
+[2025-09-07 06:57:45,468: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 06:57:45,470: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 06:57:45,471: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 06:57:45,471: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 06:57:45,471: INFO: common: Directory created at: artifacts]
+[2025-09-07 06:57:45,471: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-07 06:57:46,105: INFO: data_ingestion: File artifacts/data_ingestion/data.zip, download! with following info: 
+Connection: close
+Content-Length: 23329
+Cache-Control: max-age=300
+Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+Content-Type: application/zip
+ETag: "c69888a4ae59bc5a893392785a938ccd4937981c06ba8a9d6a21aa52b4ab5b6e"
+Strict-Transport-Security: max-age=31536000
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-XSS-Protection: 1; mode=block
+X-GitHub-Request-Id: A78D:23FABD:DEE998:10D5E70:68BD10C3
+Accept-Ranges: bytes
+Date: Sun, 07 Sep 2025 04:57:46 GMT
+Via: 1.1 varnish
+X-Served-By: cache-mad22067-MAD
+X-Cache: MISS
+X-Cache-Hits: 0
+X-Timer: S1757221066.023491,VS0,VE175
+Vary: Authorization,Accept-Encoding
+Access-Control-Allow-Origin: *
+Cross-Origin-Resource-Policy: cross-origin
+X-Fastly-Request-ID: c8694b31b1feed39d0e7b54e996e00fcf448a44e
+Expires: Sun, 07 Sep 2025 05:02:46 GMT
+Source-Age: 0
+
+]
+[2025-09-07 06:57:46,106: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-07 06:57:46,106: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 07:11:03,594: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 07:11:03,595: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 07:11:03,596: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 07:11:03,596: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 07:11:03,596: INFO: common: Directory created at: artifacts]
+[2025-09-07 07:11:03,596: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-07 07:11:03,596: INFO: data_ingestion: File already exist]
+[2025-09-07 07:11:03,598: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-07 07:11:03,598: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 14:14:18,536: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 14:14:18,539: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 14:14:18,540: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 14:14:18,541: INFO: common: Directory created at: artifacts]
+[2025-09-07 14:14:18,541: INFO: common: Directory created at: artifacts/data_validation]
+[2025-09-07 14:53:47,484: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 14:53:47,485: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 14:53:47,486: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 14:53:47,487: INFO: common: Directory created at: artifacts]
+[2025-09-07 14:53:47,487: INFO: common: Directory created at: artifacts/data_validation]
+[2025-09-07 16:23:56,410: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 16:23:56,412: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 16:23:56,413: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 16:23:56,413: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 16:23:56,414: INFO: common: Directory created at: artifacts]
+[2025-09-07 16:23:56,414: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-07 16:23:56,414: INFO: data_ingestion: File already exist]
+[2025-09-07 16:23:56,416: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-07 16:23:56,416: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 16:23:56,416: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 16:23:56,417: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 16:23:56,417: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 16:23:56,417: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 16:23:56,417: INFO: common: Directory created at: artifacts]
+[2025-09-07 16:23:56,417: INFO: common: Directory created at: artifacts/data_validation]
+[2025-09-07 16:23:56,422: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 16:24:10,640: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 16:24:10,642: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 16:24:10,643: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 16:24:10,643: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 16:24:10,644: INFO: common: Directory created at: artifacts]
+[2025-09-07 16:24:10,644: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-07 16:24:10,644: INFO: data_ingestion: File already exist]
+[2025-09-07 16:24:10,645: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-07 16:24:10,645: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 16:24:10,645: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 16:24:10,646: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 16:24:10,647: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 16:24:10,647: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 16:24:10,647: INFO: common: Directory created at: artifacts]
+[2025-09-07 16:24:10,647: INFO: common: Directory created at: artifacts/data_validation]
+[2025-09-07 16:24:10,652: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 16:29:49,132: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 16:29:49,133: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 16:29:49,134: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 16:29:49,135: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 16:29:49,135: INFO: common: Directory created at: artifacts]
+[2025-09-07 16:29:49,135: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-07 16:29:49,135: INFO: data_ingestion: File already exist]
+[2025-09-07 16:29:49,138: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-07 16:29:49,138: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 16:29:49,138: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 16:29:49,139: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 16:29:49,139: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 16:29:49,139: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 16:29:49,139: INFO: common: Directory created at: artifacts]
+[2025-09-07 16:29:49,139: INFO: common: Directory created at: artifacts/data_validation]
+[2025-09-07 16:29:49,144: INFO: data_validation_pipeline: Data Validation status: <src.datascience.components.data_validation.DataValidation object at 0x10932dca0>]
+[2025-09-07 16:29:49,144: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 16:30:27,719: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 16:30:27,720: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 16:30:27,721: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 16:30:27,722: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 16:30:27,722: INFO: common: Directory created at: artifacts]
+[2025-09-07 16:30:27,722: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-07 16:30:27,722: INFO: data_ingestion: File already exist]
+[2025-09-07 16:30:27,724: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-07 16:30:27,724: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 16:30:27,724: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 16:30:27,725: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 16:30:27,725: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 16:30:27,725: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 16:30:27,726: INFO: common: Directory created at: artifacts]
+[2025-09-07 16:30:27,726: INFO: common: Directory created at: artifacts/data_validation]
+[2025-09-07 16:30:27,731: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 17:10:03,084: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 17:10:03,087: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 17:10:03,088: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 17:10:03,090: INFO: common: Directory created at: artifacts]
+[2025-09-07 17:10:03,092: INFO: common: Directory created at: artifacts/data_transformation]
+[2025-09-07 17:10:03,094: INFO: 604983916: Reading the data from csv file]
+[2025-09-07 17:10:03,129: INFO: 604983916: Splited data into training and test sets]
+[2025-09-07 17:10:03,130: INFO: 604983916: (1199, 12)]
+[2025-09-07 17:10:03,131: INFO: 604983916: (400, 12)]
+[2025-09-07 17:26:50,062: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 17:26:50,067: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 17:26:50,071: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 17:26:50,073: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 17:26:50,074: INFO: common: Directory created at: artifacts]
+[2025-09-07 17:26:50,074: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-07 17:26:50,074: INFO: data_ingestion: File already exist]
+[2025-09-07 17:26:50,076: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-07 17:26:50,076: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 17:26:50,076: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 17:26:50,078: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 17:26:50,078: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 17:26:50,079: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 17:26:50,079: INFO: common: Directory created at: artifacts]
+[2025-09-07 17:26:50,080: INFO: common: Directory created at: artifacts/data_validation]
+[2025-09-07 17:26:50,086: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 17:26:50,086: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 17:26:50,087: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 17:26:50,088: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 17:26:50,089: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 17:26:50,089: INFO: common: Directory created at: artifacts]
+[2025-09-07 17:26:50,089: INFO: common: Directory created at: artifacts/data_transformation]
+[2025-09-07 17:26:50,089: INFO: data_transformation: Reading the data from csv file]
+[2025-09-07 17:26:50,104: INFO: data_transformation: Splited data into training and test sets]
+[2025-09-07 17:26:50,104: INFO: data_transformation: (1199, 12)]
+[2025-09-07 17:26:50,104: INFO: data_transformation: (400, 12)]
+[2025-09-07 17:26:50,104: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 17:26:55,062: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 17:26:55,063: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 17:26:55,063: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 17:26:55,064: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 17:26:55,064: INFO: common: Directory created at: artifacts]
+[2025-09-07 17:26:55,064: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-07 17:26:55,064: INFO: data_ingestion: File already exist]
+[2025-09-07 17:26:55,065: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-07 17:26:55,065: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 17:26:55,065: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 17:26:55,066: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 17:26:55,066: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 17:26:55,066: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 17:26:55,066: INFO: common: Directory created at: artifacts]
+[2025-09-07 17:26:55,066: INFO: common: Directory created at: artifacts/data_validation]
+[2025-09-07 17:26:55,069: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 17:26:55,069: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 17:26:55,069: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 17:26:55,070: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 17:26:55,070: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 17:26:55,070: INFO: common: Directory created at: artifacts]
+[2025-09-07 17:26:55,070: INFO: common: Directory created at: artifacts/data_transformation]
+[2025-09-07 17:26:55,070: INFO: data_transformation: Reading the data from csv file]
+[2025-09-07 17:26:55,078: INFO: data_transformation: Splited data into training and test sets]
+[2025-09-07 17:26:55,078: INFO: data_transformation: (1199, 12)]
+[2025-09-07 17:26:55,078: INFO: data_transformation: (400, 12)]
+[2025-09-07 17:26:55,078: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 17:58:05,541: ERROR: 857090566: 'PosixPath' object has no attribute 'artifacts_root']
+Traceback (most recent call last):
+  File "/var/folders/9x/863cwrhd5g7f39ntvlb57jd00000gn/T/ipykernel_94636/857090566.py", line 2, in <module>
+    config_manager = ConfigurationManager()
+                     ^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/9x/863cwrhd5g7f39ntvlb57jd00000gn/T/ipykernel_94636/1873467848.py", line 12, in __init__
+    create_directories([self.config.artifacts_root])
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'PosixPath' object has no attribute 'artifacts_root'
+[2025-09-07 18:00:19,258: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:00:19,261: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:00:19,263: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:00:19,264: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:00:19,264: ERROR: 857090566: "'ConfigBox' object has no attribute 'modal_training'"]
+Traceback (most recent call last):
+  File "box/box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'modal_training'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box/box.py", line 633, in box.box.Box.__getattr__
+  File "box/box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'modal_training'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box/box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'modal_training'. Did you mean: 'model_trainer'?
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box/config_box.py", line 29, in box.config_box.ConfigBox.__getattr__
+  File "box/box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'modal_training'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box/box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'modal_training'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box/box.py", line 633, in box.box.Box.__getattr__
+  File "box/box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'modal_training'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box/box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'modal_training'. Did you mean: 'model_trainer'?
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/var/folders/9x/863cwrhd5g7f39ntvlb57jd00000gn/T/ipykernel_94636/857090566.py", line 3, in <module>
+    modal_training_config = config_manager.get_data_ingestion_config()
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/9x/863cwrhd5g7f39ntvlb57jd00000gn/T/ipykernel_94636/4198701709.py", line 15, in get_data_ingestion_config
+    config = self.config.modal_training
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "box/config_box.py", line 31, in box.config_box.ConfigBox.__getattr__
+  File "box/box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'modal_training'". Did you mean: 'model_trainer'?
+[2025-09-07 18:01:04,582: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:01:04,584: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:01:04,586: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:01:04,587: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:01:04,587: ERROR: 857090566: "'ConfigBox' object has no attribute 'elasticnet'"]
+Traceback (most recent call last):
+  File "box/box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'ElasticNet'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box/box.py", line 633, in box.box.Box.__getattr__
+  File "box/box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'ElasticNet'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box/box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'ElasticNet'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box/config_box.py", line 29, in box.config_box.ConfigBox.__getattr__
+  File "box/box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'ElasticNet'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box/box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'elasticnet'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box/box.py", line 633, in box.box.Box.__getattr__
+  File "box/box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'elasticnet'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box/box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'elasticnet'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/var/folders/9x/863cwrhd5g7f39ntvlb57jd00000gn/T/ipykernel_94636/857090566.py", line 3, in <module>
+    modal_training_config = config_manager.get_data_ingestion_config()
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/9x/863cwrhd5g7f39ntvlb57jd00000gn/T/ipykernel_94636/1996728562.py", line 16, in get_data_ingestion_config
+    params = self.params.ElasticNet
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "box/config_box.py", line 31, in box.config_box.ConfigBox.__getattr__
+  File "box/box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'elasticnet'"
+[2025-09-07 18:01:12,583: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:01:12,585: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:01:12,586: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:01:12,587: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:01:12,587: ERROR: 857090566: "'ConfigBox' object has no attribute 'elasticnet'"]
+Traceback (most recent call last):
+  File "box/box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'ElasticNet'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box/box.py", line 633, in box.box.Box.__getattr__
+  File "box/box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'ElasticNet'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box/box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'ElasticNet'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box/config_box.py", line 29, in box.config_box.ConfigBox.__getattr__
+  File "box/box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'ElasticNet'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box/box.py", line 594, in box.box.Box.__getitem__
+KeyError: 'elasticnet'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "box/box.py", line 633, in box.box.Box.__getattr__
+  File "box/box.py", line 621, in box.box.Box.__getitem__
+box.exceptions.BoxKeyError: "'elasticnet'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "box/box.py", line 635, in box.box.Box.__getattr__
+AttributeError: 'ConfigBox' object has no attribute 'elasticnet'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/var/folders/9x/863cwrhd5g7f39ntvlb57jd00000gn/T/ipykernel_94636/857090566.py", line 3, in <module>
+    modal_training_config = config_manager.get_data_ingestion_config()
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/9x/863cwrhd5g7f39ntvlb57jd00000gn/T/ipykernel_94636/1996728562.py", line 16, in get_data_ingestion_config
+    params = self.params.ElasticNet
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "box/config_box.py", line 31, in box.config_box.ConfigBox.__getattr__
+  File "box/box.py", line 649, in box.box.Box.__getattr__
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'elasticnet'"
+[2025-09-07 18:03:25,669: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:03:25,672: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:03:25,676: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:03:25,678: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:03:25,679: INFO: common: Directory created at: artifacts/model_trainer]
+[2025-09-07 18:03:25,724: INFO: 857090566: Model training completed successfully.]
+[2025-09-07 18:32:53,564: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 18:32:53,567: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:32:53,569: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:32:53,570: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:32:53,570: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:32:53,570: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-07 18:32:53,570: INFO: data_ingestion: File already exist]
+[2025-09-07 18:32:53,573: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-07 18:32:53,573: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 18:32:53,573: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 18:32:53,574: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:32:53,574: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:32:53,575: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:32:53,576: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:32:53,576: INFO: common: Directory created at: artifacts/data_validation]
+[2025-09-07 18:32:53,581: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 18:32:53,581: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 18:32:53,582: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:32:53,583: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:32:53,584: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:32:53,584: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:32:53,584: INFO: common: Directory created at: artifacts/data_transformation]
+[2025-09-07 18:32:53,584: INFO: data_transformation: Reading the data from csv file]
+[2025-09-07 18:32:53,599: INFO: data_transformation: Splited data into training and test sets]
+[2025-09-07 18:32:53,599: INFO: data_transformation: (1199, 12)]
+[2025-09-07 18:32:53,599: INFO: data_transformation: (400, 12)]
+[2025-09-07 18:32:53,599: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 18:32:53,599: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Model Trainer Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 18:32:53,600: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:32:53,601: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:32:53,601: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:32:53,602: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:32:53,602: ERROR: main: 'ConfigurationManager' object has no attribute 'get_model_trainer_config']
+Traceback (most recent call last):
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/main.py", line 45, in <module>
+    obj.model_trainer()
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/src/datascience/pipeline/model_trainer_pipeline.py", line 12, in model_trainer
+    model_trainer_config = config.get_model_trainer_config()
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigurationManager' object has no attribute 'get_model_trainer_config'
+[2025-09-07 18:34:31,060: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 18:34:31,062: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:34:31,063: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:34:31,064: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:34:31,064: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:34:31,064: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-07 18:34:31,064: INFO: data_ingestion: File already exist]
+[2025-09-07 18:34:31,065: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-07 18:34:31,065: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 18:34:31,065: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 18:34:31,066: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:34:31,066: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:34:31,067: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:34:31,067: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:34:31,067: INFO: common: Directory created at: artifacts/data_validation]
+[2025-09-07 18:34:31,071: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 18:34:31,071: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 18:34:31,072: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:34:31,073: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:34:31,073: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:34:31,073: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:34:31,073: INFO: common: Directory created at: artifacts/data_transformation]
+[2025-09-07 18:34:31,073: INFO: data_transformation: Reading the data from csv file]
+[2025-09-07 18:34:31,084: INFO: data_transformation: Splited data into training and test sets]
+[2025-09-07 18:34:31,084: INFO: data_transformation: (1199, 12)]
+[2025-09-07 18:34:31,084: INFO: data_transformation: (400, 12)]
+[2025-09-07 18:34:31,084: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 18:34:31,084: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Model Trainer Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 18:34:31,085: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:34:31,085: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:34:31,086: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:34:31,086: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:34:31,086: ERROR: main: 'ConfigurationManager' object has no attribute 'get_model_trainer_config']
+Traceback (most recent call last):
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/main.py", line 45, in <module>
+    obj.model_trainer()
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/src/datascience/pipeline/model_trainer_pipeline.py", line 12, in model_trainer
+    model_trainer_config = config.get_model_trainer_config()
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigurationManager' object has no attribute 'get_model_trainer_config'. Did you mean: 'get_model_training_config'?
+[2025-09-07 18:34:55,782: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 18:34:55,783: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:34:55,784: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:34:55,785: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:34:55,785: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:34:55,785: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-07 18:34:55,785: INFO: data_ingestion: File already exist]
+[2025-09-07 18:34:55,786: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-07 18:34:55,786: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 18:34:55,786: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 18:34:55,787: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:34:55,787: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:34:55,788: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:34:55,788: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:34:55,788: INFO: common: Directory created at: artifacts/data_validation]
+[2025-09-07 18:34:55,792: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 18:34:55,792: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 18:34:55,793: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:34:55,793: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:34:55,794: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:34:55,794: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:34:55,794: INFO: common: Directory created at: artifacts/data_transformation]
+[2025-09-07 18:34:55,794: INFO: data_transformation: Reading the data from csv file]
+[2025-09-07 18:34:55,806: INFO: data_transformation: Splited data into training and test sets]
+[2025-09-07 18:34:55,806: INFO: data_transformation: (1199, 12)]
+[2025-09-07 18:34:55,806: INFO: data_transformation: (400, 12)]
+[2025-09-07 18:34:55,806: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 18:34:55,806: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Model Trainer Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 18:34:55,807: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:34:55,807: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:34:55,808: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:34:55,808: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:34:55,808: INFO: common: Directory created at: artifacts/model_trainer]
+[2025-09-07 18:34:55,816: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Model Trainer Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 18:35:09,037: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 18:35:09,038: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:35:09,039: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:35:09,040: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:35:09,040: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:35:09,040: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-07 18:35:09,040: INFO: data_ingestion: File already exist]
+[2025-09-07 18:35:09,042: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-07 18:35:09,042: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 18:35:09,042: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 18:35:09,043: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:35:09,043: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:35:09,044: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:35:09,044: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:35:09,044: INFO: common: Directory created at: artifacts/data_validation]
+[2025-09-07 18:35:09,049: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 18:35:09,049: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 18:35:09,050: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:35:09,050: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:35:09,051: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:35:09,051: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:35:09,051: INFO: common: Directory created at: artifacts/data_transformation]
+[2025-09-07 18:35:09,051: INFO: data_transformation: Reading the data from csv file]
+[2025-09-07 18:35:09,062: INFO: data_transformation: Splited data into training and test sets]
+[2025-09-07 18:35:09,062: INFO: data_transformation: (1199, 12)]
+[2025-09-07 18:35:09,062: INFO: data_transformation: (400, 12)]
+[2025-09-07 18:35:09,062: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-07 18:35:09,062: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Model Trainer Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-07 18:35:09,063: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-07 18:35:09,063: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-07 18:35:09,064: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-07 18:35:09,064: INFO: common: Directory created at: artifacts]
+[2025-09-07 18:35:09,064: INFO: common: Directory created at: artifacts/model_trainer]
+[2025-09-07 18:35:09,068: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Model Trainer Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 14:52:54,028: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 14:52:54,034: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 14:52:54,036: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 14:52:54,037: INFO: common: Directory created at: artifacts]
+[2025-09-14 14:53:46,027: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 14:53:46,031: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 14:53:46,033: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 14:53:46,034: INFO: common: Directory created at: artifacts]
+[2025-09-14 14:53:46,349: ERROR: common: Error saving json file at: artifacts/model_evaluation/metrics.json. Error: [Errno 2] No such file or directory: 'artifacts/model_evaluation/metrics.json']
+[2025-09-14 14:54:50,531: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 14:54:50,533: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 14:54:50,534: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 14:54:50,535: INFO: common: Directory created at: artifacts]
+[2025-09-14 14:54:50,535: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 14:54:50,774: INFO: common: json file saved at: artifacts/model_evaluation/metrics.json]
+[2025-09-14 14:59:20,347: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 14:59:20,351: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 14:59:20,353: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 14:59:20,353: INFO: common: Directory created at: artifacts]
+[2025-09-14 14:59:20,354: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 14:59:20,628: INFO: common: json file saved at: artifacts/model_evaluation/metrics.json]
+[2025-09-14 15:00:20,449: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 15:00:20,453: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 15:00:20,458: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 15:00:20,461: INFO: common: Directory created at: artifacts]
+[2025-09-14 15:00:20,463: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 15:00:20,684: INFO: common: json file saved at: artifacts/model_evaluation/metrics.json]
+[2025-09-14 15:00:45,209: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 15:00:45,211: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 15:00:45,212: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 15:00:45,213: INFO: common: Directory created at: artifacts]
+[2025-09-14 15:00:45,215: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 15:00:45,436: INFO: common: json file saved at: artifacts/model_evaluation/metrics.json]
+[2025-09-14 15:03:44,570: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 15:03:44,572: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 15:03:44,573: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 15:03:44,574: INFO: common: Directory created at: artifacts]
+[2025-09-14 15:03:44,574: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 15:03:44,815: INFO: common: json file saved at: artifacts/model_evaluation/metrics.json]
+[2025-09-14 15:07:35,510: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 15:07:35,514: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 15:07:35,516: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 15:07:35,521: INFO: common: Directory created at: artifacts]
+[2025-09-14 15:07:35,522: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 15:07:35,829: INFO: common: json file saved at: artifacts/model_evaluation/metrics.json]
+[2025-09-14 15:09:45,617: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 15:09:45,620: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 15:09:45,622: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 15:09:45,623: INFO: common: Directory created at: artifacts]
+[2025-09-14 15:09:45,623: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 15:09:45,868: INFO: common: json file saved at: artifacts/model_evaluation/metrics.json]
+[2025-09-14 15:10:36,921: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 15:10:36,923: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 15:10:36,924: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 15:10:36,925: INFO: common: Directory created at: artifacts]
+[2025-09-14 15:10:36,925: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 15:10:37,169: INFO: common: json file saved at: artifacts/model_evaluation/metrics.json]
+[2025-09-14 15:12:57,423: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 15:12:57,427: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 15:12:57,431: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 15:12:57,433: INFO: common: Directory created at: artifacts]
+[2025-09-14 15:12:57,435: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 15:12:57,697: INFO: common: json file saved at: artifacts/model_evaluation/metrics.json]
+[2025-09-14 15:16:25,811: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 15:16:25,813: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 15:16:25,814: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 15:16:25,817: INFO: common: Directory created at: artifacts]
+[2025-09-14 15:16:25,821: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 15:16:26,118: INFO: common: json file saved at: artifacts/model_evaluation/metrics.json]
+[2025-09-14 15:20:12,394: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 15:20:12,400: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 15:20:12,402: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 15:20:12,404: INFO: common: Directory created at: artifacts]
+[2025-09-14 15:20:12,405: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 15:20:12,670: INFO: common: json file saved at: artifacts/model_evaluation/metrics.json]
+[2025-09-14 15:20:30,580: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 15:20:30,582: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 15:20:30,584: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 15:20:30,585: INFO: common: Directory created at: artifacts]
+[2025-09-14 15:20:30,585: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 15:20:30,823: INFO: common: json file saved at: artifacts/model_evaluation/metrics.json]
+[2025-09-14 15:25:22,235: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 15:25:22,236: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 15:25:22,237: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 15:25:22,237: INFO: common: Directory created at: artifacts]
+[2025-09-14 15:25:22,238: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 15:25:22,704: INFO: common: json file saved at: artifacts/model_evaluation/metrics.json]
+[2025-09-14 15:38:28,488: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 15:38:28,493: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 15:38:28,494: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 15:38:28,495: INFO: common: Directory created at: artifacts]
+[2025-09-14 15:38:28,495: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 15:38:28,904: INFO: common: json file saved at: artifacts/model_evaluation/metrics.json]
+[2025-09-14 15:47:34,978: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 15:47:34,979: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 15:47:34,980: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 15:47:34,981: INFO: common: Directory created at: artifacts]
+[2025-09-14 15:47:34,981: ERROR: 857090566: 'ConfigurationManager' object has no attribute 'get_data_ingestion_config']
+Traceback (most recent call last):
+  File "/var/folders/9x/863cwrhd5g7f39ntvlb57jd00000gn/T/ipykernel_90772/857090566.py", line 3, in <module>
+    modal_training_config = config_manager.get_data_ingestion_config()
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigurationManager' object has no attribute 'get_data_ingestion_config'
+[2025-09-14 15:48:08,087: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 15:48:08,097: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 15:48:08,098: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 15:48:08,099: INFO: common: Directory created at: artifacts]
+[2025-09-14 15:48:08,099: INFO: common: Directory created at: artifacts/model_trainer]
+[2025-09-14 15:48:08,124: INFO: 2646160379: Model training completed successfully.]
+[2025-09-14 15:48:14,879: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 15:48:14,886: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 15:48:14,890: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 15:48:14,893: INFO: common: Directory created at: artifacts]
+[2025-09-14 15:48:14,895: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 15:48:15,143: INFO: common: json file saved at: artifacts/model_evaluation/metrics.json]
+[2025-09-14 16:13:37,726: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:13:37,727: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:13:37,728: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:13:37,729: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:13:37,729: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:13:37,729: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-14 16:13:37,730: INFO: data_ingestion: File already exist]
+[2025-09-14 16:13:37,732: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-14 16:13:37,732: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:13:37,732: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:13:37,732: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:13:37,733: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:13:37,733: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:13:37,733: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:13:37,733: INFO: common: Directory created at: artifacts/data_validation]
+[2025-09-14 16:13:37,737: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:13:37,738: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:13:37,738: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:13:37,739: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:13:37,739: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:13:37,739: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:13:37,739: INFO: common: Directory created at: artifacts/data_transformation]
+[2025-09-14 16:13:37,739: INFO: data_transformation: Reading the data from csv file]
+[2025-09-14 16:13:37,753: INFO: data_transformation: Splited data into training and test sets]
+[2025-09-14 16:13:37,753: INFO: data_transformation: (1199, 12)]
+[2025-09-14 16:13:37,753: INFO: data_transformation: (400, 12)]
+[2025-09-14 16:13:37,754: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:13:37,754: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Model Trainer Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:13:37,755: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:13:37,755: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:13:37,756: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:13:37,756: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:13:37,756: INFO: common: Directory created at: artifacts/model_trainer]
+[2025-09-14 16:13:37,767: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Model Trainer Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:13:37,767: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Model Evaluation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:13:37,768: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:13:37,769: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:13:37,769: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:13:37,769: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:13:37,769: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 16:13:37,769: ERROR: main: 'ModelEvaluation' object has no attribute 'evaluate']
+Traceback (most recent call last):
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/main.py", line 56, in <module>
+    obj.model_evaluation()
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/src/datascience/pipeline/model_evaluation_pipeline.py", line 13, in model_evaluation
+    model_evaluation.evaluate()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ModelEvaluation' object has no attribute 'evaluate'
+[2025-09-14 16:15:17,334: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:15:17,335: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:15:17,336: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:15:17,337: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:15:17,337: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:15:17,337: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-14 16:15:17,337: INFO: data_ingestion: File already exist]
+[2025-09-14 16:15:17,339: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-14 16:15:17,339: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:15:17,339: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:15:17,340: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:15:17,340: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:15:17,340: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:15:17,340: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:15:17,340: INFO: common: Directory created at: artifacts/data_validation]
+[2025-09-14 16:15:17,345: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:15:17,345: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:15:17,346: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:15:17,346: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:15:17,347: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:15:17,347: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:15:17,347: INFO: common: Directory created at: artifacts/data_transformation]
+[2025-09-14 16:15:17,347: INFO: data_transformation: Reading the data from csv file]
+[2025-09-14 16:15:17,357: INFO: data_transformation: Splited data into training and test sets]
+[2025-09-14 16:15:17,357: INFO: data_transformation: (1199, 12)]
+[2025-09-14 16:15:17,357: INFO: data_transformation: (400, 12)]
+[2025-09-14 16:15:17,358: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:15:17,358: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Model Trainer Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:15:17,358: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:15:17,359: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:15:17,359: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:15:17,359: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:15:17,359: INFO: common: Directory created at: artifacts/model_trainer]
+[2025-09-14 16:15:17,365: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Model Trainer Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:15:17,365: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Model Evaluation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:15:17,365: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:15:17,366: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:15:17,366: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:15:17,366: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:15:17,366: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 16:15:17,366: ERROR: main: 'ModelEvaluation' object has no attribute 'evaluate']
+Traceback (most recent call last):
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/main.py", line 56, in <module>
+    obj.model_evaluation()
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/src/datascience/pipeline/model_evaluation_pipeline.py", line 13, in model_evaluation
+    model_evaluation.evaluate()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ModelEvaluation' object has no attribute 'evaluate'
+[2025-09-14 16:16:00,935: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:16:00,937: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:16:00,938: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:16:00,939: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:16:00,939: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:16:00,939: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-14 16:16:00,939: INFO: data_ingestion: File already exist]
+[2025-09-14 16:16:00,941: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-14 16:16:00,941: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:16:00,941: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:16:00,942: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:16:00,942: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:16:00,943: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:16:00,943: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:16:00,943: INFO: common: Directory created at: artifacts/data_validation]
+[2025-09-14 16:16:00,947: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:16:00,947: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:16:00,948: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:16:00,949: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:16:00,949: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:16:00,949: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:16:00,949: INFO: common: Directory created at: artifacts/data_transformation]
+[2025-09-14 16:16:00,949: INFO: data_transformation: Reading the data from csv file]
+[2025-09-14 16:16:00,960: INFO: data_transformation: Splited data into training and test sets]
+[2025-09-14 16:16:00,960: INFO: data_transformation: (1199, 12)]
+[2025-09-14 16:16:00,960: INFO: data_transformation: (400, 12)]
+[2025-09-14 16:16:00,960: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:16:00,960: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Model Trainer Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:16:00,961: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:16:00,961: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:16:00,962: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:16:00,962: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:16:00,962: INFO: common: Directory created at: artifacts/model_trainer]
+[2025-09-14 16:16:00,967: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Model Trainer Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:16:00,967: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Model Evaluation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:16:00,968: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:16:00,968: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:16:00,969: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:16:00,969: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:16:00,969: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 16:16:01,542: ERROR: main: API request to endpoint /api/2.0/mlflow/runs/create failed with error code 403 != 200. Response body: '']
+Traceback (most recent call last):
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/main.py", line 56, in <module>
+    obj.model_evaluation()
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/src/datascience/pipeline/model_evaluation_pipeline.py", line 13, in model_evaluation
+    model_evaluation.log_into_mlflow()
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/src/datascience/components/model_evalualtion.py", line 37, in log_into_mlflow
+    with mlflow.start_run():
+         ^^^^^^^^^^^^^^^^^^
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/.venv/lib/python3.12/site-packages/mlflow/tracking/fluent.py", line 446, in start_run
+    active_run_obj = client.create_run(
+                     ^^^^^^^^^^^^^^^^^^
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/.venv/lib/python3.12/site-packages/mlflow/tracking/client.py", line 418, in create_run
+    return self._tracking_client.create_run(experiment_id, start_time, tags, run_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/.venv/lib/python3.12/site-packages/mlflow/tracking/_tracking_service/client.py", line 171, in create_run
+    return self.store.create_run(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/.venv/lib/python3.12/site-packages/mlflow/store/tracking/rest_store.py", line 220, in create_run
+    response_proto = self._call_endpoint(CreateRun, req_body)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/.venv/lib/python3.12/site-packages/mlflow/store/tracking/rest_store.py", line 90, in _call_endpoint
+    return call_endpoint(self.get_host_creds(), endpoint, method, json_body, response_proto)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/.venv/lib/python3.12/site-packages/mlflow/utils/rest_utils.py", line 402, in call_endpoint
+    response = verify_rest_response(response, endpoint)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/muhammadimransaeed/MLOPS/datascienceproject/.venv/lib/python3.12/site-packages/mlflow/utils/rest_utils.py", line 265, in verify_rest_response
+    raise MlflowException(
+mlflow.exceptions.MlflowException: API request to endpoint /api/2.0/mlflow/runs/create failed with error code 403 != 200. Response body: ''
+[2025-09-14 16:19:20,713: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:19:20,714: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:19:20,717: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:19:20,717: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:19:20,718: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:19:20,718: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-14 16:19:20,718: INFO: data_ingestion: File already exist]
+[2025-09-14 16:19:20,719: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-14 16:19:20,719: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:19:20,719: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:19:20,720: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:19:20,720: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:19:20,720: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:19:20,721: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:19:20,721: INFO: common: Directory created at: artifacts/data_validation]
+[2025-09-14 16:19:20,725: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:19:20,725: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:19:20,726: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:19:20,726: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:19:20,727: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:19:20,727: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:19:20,727: INFO: common: Directory created at: artifacts/data_transformation]
+[2025-09-14 16:19:20,727: INFO: data_transformation: Reading the data from csv file]
+[2025-09-14 16:19:20,738: INFO: data_transformation: Splited data into training and test sets]
+[2025-09-14 16:19:20,738: INFO: data_transformation: (1199, 12)]
+[2025-09-14 16:19:20,738: INFO: data_transformation: (400, 12)]
+[2025-09-14 16:19:20,738: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:19:20,738: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Model Trainer Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:19:20,739: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:19:20,740: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:19:20,740: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:19:20,740: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:19:20,741: INFO: common: Directory created at: artifacts/model_trainer]
+[2025-09-14 16:19:20,749: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Model Trainer Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:19:20,749: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Model Evaluation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:19:20,750: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:19:20,751: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:19:20,751: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:19:20,751: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:19:20,751: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 16:19:21,290: INFO: common: json file saved at: artifacts/model_evaluation/metrics.json]
+[2025-09-14 16:19:28,154: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Model Evaluation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:32:13,514: INFO: _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.1.130:8080]
+[2025-09-14 16:32:13,514: INFO: _internal: [33mPress CTRL+C to quit[0m]
+[2025-09-14 16:32:19,905: INFO: _internal: 192.168.1.130 - - [14/Sep/2025 16:32:19] "GET / HTTP/1.1" 200 -]
+[2025-09-14 16:32:19,959: INFO: _internal: 192.168.1.130 - - [14/Sep/2025 16:32:19] "[33mGET /static/assets/img/form-v9.jpg HTTP/1.1[0m" 404 -]
+[2025-09-14 16:32:20,475: INFO: _internal: 192.168.1.130 - - [14/Sep/2025 16:32:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -]
+[2025-09-14 16:32:28,377: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:32:28,378: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:32:28,379: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:32:28,380: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:32:28,380: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:32:28,380: INFO: common: Directory created at: artifacts/data_ingestion]
+[2025-09-14 16:32:28,380: INFO: data_ingestion: File already exist]
+[2025-09-14 16:32:28,382: INFO: data_ingestion: Files extracted to: artifacts/data_ingestion]
+[2025-09-14 16:32:28,382: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Ingestion Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:32:28,382: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:32:28,383: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:32:28,383: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:32:28,384: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:32:28,384: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:32:28,384: INFO: common: Directory created at: artifacts/data_validation]
+[2025-09-14 16:32:28,389: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Validation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:32:28,389: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:32:28,390: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:32:28,390: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:32:28,390: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:32:28,391: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:32:28,391: INFO: common: Directory created at: artifacts/data_transformation]
+[2025-09-14 16:32:28,391: INFO: data_transformation: Reading the data from csv file]
+[2025-09-14 16:32:28,409: INFO: data_transformation: Splited data into training and test sets]
+[2025-09-14 16:32:28,409: INFO: data_transformation: (1199, 12)]
+[2025-09-14 16:32:28,409: INFO: data_transformation: (400, 12)]
+[2025-09-14 16:32:28,409: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Data Transformation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:32:28,409: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Model Trainer Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:32:28,410: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:32:28,411: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:32:28,411: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:32:28,412: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:32:28,412: INFO: common: Directory created at: artifacts/model_trainer]
+[2025-09-14 16:32:28,423: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Model Trainer Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:32:28,423: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Model Evaluation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<]
+[2025-09-14 16:32:28,424: INFO: common: yaml file: config/config.yaml loaded successfully]
+[2025-09-14 16:32:28,424: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-09-14 16:32:28,425: INFO: common: yaml file: schema.yaml loaded successfully]
+[2025-09-14 16:32:28,425: INFO: common: Directory created at: artifacts]
+[2025-09-14 16:32:28,425: INFO: common: Directory created at: artifacts/model_evaluation]
+[2025-09-14 16:32:29,027: INFO: common: json file saved at: artifacts/model_evaluation/metrics.json]
+[2025-09-14 16:32:35,816: INFO: main: >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Completed Model Evaluation Stage <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+
+]
+[2025-09-14 16:32:36,132: INFO: _internal: 192.168.1.130 - - [14/Sep/2025 16:32:36] "GET /train HTTP/1.1" 200 -]
+[2025-09-14 16:32:45,224: INFO: _internal: 192.168.1.130 - - [14/Sep/2025 16:32:45] "GET / HTTP/1.1" 200 -]
+[2025-09-14 16:32:45,237: INFO: _internal: 192.168.1.130 - - [14/Sep/2025 16:32:45] "[33mGET /static/assets/img/form-v9.jpg HTTP/1.1[0m" 404 -]
+[2025-09-14 16:35:16,155: INFO: _internal: 192.168.1.130 - - [14/Sep/2025 16:35:16] "GET / HTTP/1.1" 200 -]
+[2025-09-14 16:35:16,193: INFO: _internal: 192.168.1.130 - - [14/Sep/2025 16:35:16] "[33mGET /static/assets/img/form-v9.jpg HTTP/1.1[0m" 404 -]
+[2025-09-14 16:35:18,126: INFO: _internal: 192.168.1.130 - - [14/Sep/2025 16:35:18] "GET / HTTP/1.1" 200 -]
+[2025-09-14 16:35:18,141: INFO: _internal: 192.168.1.130 - - [14/Sep/2025 16:35:18] "[33mGET /static/assets/img/form-v9.jpg HTTP/1.1[0m" 404 -]
+[2025-09-14 16:35:18,205: INFO: _internal: 192.168.1.130 - - [14/Sep/2025 16:35:18] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -]
+[2025-09-14 16:35:26,748: INFO: _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.1.130:8080]
+[2025-09-14 16:35:26,748: INFO: _internal: [33mPress CTRL+C to quit[0m]
+[2025-09-14 16:35:33,911: INFO: _internal: 192.168.1.130 - - [14/Sep/2025 16:35:33] "GET / HTTP/1.1" 200 -]
+[2025-09-14 16:36:45,041: INFO: _internal: 192.168.1.130 - - [14/Sep/2025 16:36:45] "GET / HTTP/1.1" 200 -]
+[2025-09-14 16:37:04,764: INFO: _internal: 192.168.1.130 - - [14/Sep/2025 16:37:04] "POST /predict HTTP/1.1" 200 -]
+[2025-09-14 16:41:50,058: INFO: _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.1.130:8080]
+[2025-09-14 16:41:50,059: INFO: _internal: [33mPress CTRL+C to quit[0m]
+[2025-09-14 16:41:52,406: INFO: _internal: 192.168.1.130 - - [14/Sep/2025 16:41:52] "GET / HTTP/1.1" 200 -]
+[2025-09-14 16:42:16,001: INFO: _internal: 192.168.1.130 - - [14/Sep/2025 16:42:16] "POST /predict HTTP/1.1" 200 -]
+[2025-09-14 16:42:20,784: INFO: _internal: 192.168.1.130 - - [14/Sep/2025 16:42:20] "GET / HTTP/1.1" 200 -]
